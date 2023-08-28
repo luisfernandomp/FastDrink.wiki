@@ -36,7 +36,7 @@ Envolvidos com o produto: bartenders e funcionários do estabelecimento.
 
 > * Escolher Método de Pagamento: Os clientes têm a flexibilidade de escolher entre diferentes métodos de pagamento aceitos pelo sistema, como cartões de crédito, débito ou outros métodos eletrônicos. 
 
-**Administrador do Sistema**
+**Ator Administrador do Sistema**
 
 > * Imprimir Nota: Após a conclusão do pedido e pagamento, há a opção de imprimir uma nota ou recibo que detalha os itens incluídos no pedido, as quantidades, os preços individuais e o valor total a pagar. 
 
