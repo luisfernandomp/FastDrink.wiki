@@ -53,7 +53,7 @@ Envolvidos com o produto: bartenders e funcionários do estabelecimento.
 
 > * Processar Pagamento: Este caso de uso permite que os funcionários registrem o pagamento do cliente e a transação como paga no sistema. 
 
-> * Imprimir Nota: ...
+> * Imprimir Nota: Este caso de uso é uma inclusão do UC Processar Pagamento. Após a conclusão do processamento do pagamento o sistema irá imprirmir uma cumpom fiscal contendo o número do pedido, a descrição dos itens e o total do pedido. O cliente retira a nota do Toten e o caso de uso é encerrado. 
 
 
 
