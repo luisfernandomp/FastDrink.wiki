@@ -48,7 +48,6 @@ Envolvidos com o produto: bartenders e funcionários do estabelecimento.
 
 **Gerenciar Carrinho:** Os clientes podem adicionar, remover ou ajustar as quantidades dos itens no carrinho de compras antes de finalizarem o pedido. Isso permite uma revisão final antes do pagamento. 
 
-**Escolher Método de Pagamento: **Os clientes têm a flexibilidade de escolher entre diferentes métodos de pagamento aceitos p
-[caso de uso projeto.xlsx](https://github.com/luisfernandomp/FastDrink/files/12449664/caso.de.uso.projeto.xlsx)
-elo sistema, como cartões de crédito, débito ou outros métodos eletrônicos. 
+**Escolher Método de Pagamento: **Os clientes têm a flexibilidade de escolher entre diferentes métodos de pagamento aceitos pelo sistema, como cartões de crédito, débito ou outros métodos eletrônicos. 
 
+<img width="1335" alt="Screen Shot 2023-08-27 at 23 23 58" src="https://github.com/luisfernandomp/FastDrink/assets/76019084/4baac06d-13b9-4933-a298-0fd0f524e578">
