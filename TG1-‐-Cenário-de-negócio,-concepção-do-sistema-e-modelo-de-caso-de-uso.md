@@ -17,3 +17,38 @@ Envolvidos com o produto: bartenders e funcionários do estabelecimento.
 > * Segurança: o sistema deve guardar de forma segura os dados dos usuários como dados pessoais, dados de crédito e etc.
 > * Disponibilidade: o sistema deve ser rápido no processamento do pedido e ter alta disponibilidade.
 > * Usabilidade: o sistema deve desenvolvido para ser o mais intuitivo possível, o usuário não deve ter dúvidas quanto a como realizar um pedido pela plataforma.
+
+## CASO DE USO
+
+**Realizar Pedido: **Nesse caso de uso, os clientes têm a capacidade de selecionar os itens que desejam adquirir e adicioná-los ao carrinho de compras. Eles podem escolher entre uma variedade de produtos disponíveis no menu, ajustar quantidades e visualizar o total acumulado antes de prosseguir para o pagamento. 
+
+
+**Imprimir Nota:** Após a conclusão do pedido e pagamento, há a opção de imprimir uma nota ou recibo que detalha os itens incluídos no pedido, as quantidades, os preços individuais e o valor total a pagar. 
+
+
+**Receber Pedido:** Funcionários responsáveis pelo preparo e entrega dos pedidos recebem as informações dos itens solicitados pelos clientes. Eles usam essa função para confirmar os itens a serem preparados e monitorar o status da preparação até a conclusão. 
+
+
+**Processar Pagamento:** Este caso de uso permite que os funcionários registrem o pagamento do cliente e a transação como paga no sistema. 
+
+**Pagar:** Após revisar o pedido e o total a pagar, os clientes iniciam o processo de pagamento. Eles podem optar por diferentes métodos de pagamento, como cartão de crédito, débito ou dinheiro, conforme disponibilizado pelo sistema. 
+
+
+**Gerenciar Menu: **Os administradores do sistema têm a capacidade de adicionar, editar ou remover itens do menu disponível. Isso envolve a definição de descrições, preços e possíveis categorias para os itens, garantindo que o menu esteja sempre atualizado. 
+
+
+**Executar Pedido: **Funcionários que estão encarregados de preparar os pedidos utilizam essa funcionalidade para obter informações detalhadas sobre os itens a serem preparados. Isso inclui detalhes sobre modificações, opções de preparo e embalagem, garantindo que o pedido seja atendido de acordo com as especificações do cliente.
+
+
+**Consultar Menu:** Os clientes podem visualizar o menu disponível para escolher os itens que desejam pedir. Essa função permite que eles explorem as diferentes opções, seus preços e descrições antes de fazer uma seleção.
+
+**Finalizar Pedido: **Após a preparação dos itens e o pagamento serem concluídos, os funcionários encarregados podem marcar o pedido como finalizado no sistema. Isso sinaliza que o pedido está pronto para entrega ou para ser retirado pelo cliente.
+
+**Cancelar Pedido:** Os clientes têm a opção de cancelar um pedido antes que ele seja finalizado. 
+
+**Gerenciar Carrinho:** Os clientes podem adicionar, remover ou ajustar as quantidades dos itens no carrinho de compras antes de finalizarem o pedido. Isso permite uma revisão final antes do pagamento. 
+
+**Escolher Método de Pagamento: **Os clientes têm a flexibilidade de escolher entre diferentes métodos de pagamento aceitos p
+[caso de uso projeto.xlsx](https://github.com/luisfernandomp/FastDrink/files/12449664/caso.de.uso.projeto.xlsx)
+elo sistema, como cartões de crédito, débito ou outros métodos eletrônicos. 
+
