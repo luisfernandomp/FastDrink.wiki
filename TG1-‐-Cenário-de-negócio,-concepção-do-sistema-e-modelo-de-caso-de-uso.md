@@ -1,3 +1,4 @@
+## Cenário de negócio
 **1 - O problema ou oportunidade percebida:**
 > R: Pessoas em festas em casas noturnas muitas vezes possuem problemas para pedir com agilidade suas bebidas, visto que são poucas pessoas para atender todos os pedidos. Logo, percebeu-se a oportunidade de aumentar a eficiência desse processo, implementando totens nesses locais, para que cada cliente faça seu pedido e já realize o pagamento, sem ter que passar por grandes filas e, consequentemente, não desperdiçar muito tempo no pagamento do que consumiu no evento.
 
