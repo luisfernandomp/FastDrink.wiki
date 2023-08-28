@@ -1,4 +1,4 @@
-# 5. Identifique os principais critérios de qualidade para o produto.
+### 5. Identifique os principais critérios de qualidade para o produto.
 R: O principais critérios para a qualidade do sistema serão:
 * Escalabilidade: o sistema deve ser capaz de escalar a medida que mais pessoas acessam a plataforma sem perder a qualidade.
 * Segurança: o sistema deve guardar de forma segura os dados dos usuários como dados pessoais, dados de crédito e etc.
