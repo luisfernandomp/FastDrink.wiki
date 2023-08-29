@@ -57,6 +57,8 @@ Envolvidos com o produto: bartenders e funcionários do estabelecimento.
 > * Imprimir Nota: Este caso de uso é uma inclusão do UC Processar Pagamento. Após a conclusão do processamento do pagamento o sistema irá imprirmir uma cumpom fiscal contendo o número do pedido, a descrição dos itens e o total do pedido. O cliente retira a nota do Toten e o caso de uso é encerrado. 
 
 ## Modelo de Caso de Uso - Inicial 
+![image](https://github.com/luisfernandomp/FastDrink/assets/53625024/f3505a0e-cf60-4c5f-9aa8-e9aafd915d39)
+
 ![realizarPedido - inicial](https://github.com/luisfernandomp/FastDrink/assets/80864991/2469b9fb-15a7-4f11-9f66-9f9874433a55)
 
 
