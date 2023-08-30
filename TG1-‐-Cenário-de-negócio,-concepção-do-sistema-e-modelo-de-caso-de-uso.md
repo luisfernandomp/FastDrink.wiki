@@ -41,7 +41,23 @@ Envolvidos com o produto: bartenders e funcionários do estabelecimento.
 > * Finalizar Pedido: Esse caso de uso inicia quando o funcionário finaliza o preparo do pedido. O funcionário confima a finalização do pedido. O sistema atualiza o status do pedido para finalizado e exibe o pedido no painel. O cliente retira o pedido mostrando o recibo. O sistema atualiza o painel e o pedido para de ser listado. O caso de uso encerra.
 
 ## Modelo de Caso de Uso - Inicial 
-![image](https://github.com/luisfernandomp/FastDrink/assets/53625024/f3505a0e-cf60-4c5f-9aa8-e9aafd915d39)
+![image](https://github.com/luisfernandomp/FastDrink/assets/53625024/42a2e9b2-18db-4d12-a500-1d324fa15de4)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ![realizarPedido - inicial](https://github.com/luisfernandomp/FastDrink/assets/80864991/2469b9fb-15a7-4f11-9f66-9f9874433a55)
 
