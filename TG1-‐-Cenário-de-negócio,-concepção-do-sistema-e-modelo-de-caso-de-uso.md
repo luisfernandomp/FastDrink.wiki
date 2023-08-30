@@ -49,20 +49,3 @@ Envolvidos com o produto: bartenders e funcionários do estabelecimento.
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-![realizarPedido - inicial](https://github.com/luisfernandomp/FastDrink/assets/80864991/2469b9fb-15a7-4f11-9f66-9f9874433a55)
-
-
-
