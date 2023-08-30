@@ -24,22 +24,21 @@ Envolvidos com o produto: bartenders e funcionários do estabelecimento.
 ![image](https://github.com/luisfernandomp/FastDrink/assets/53625024/3bdfa122-0f29-42a4-96ce-fc1623b3373e)
 
 **Ator Cliente**
-> * Realizar Pedido: Nesse caso de uso, os clientes têm a capacidade de selecionar os itens que desejam adquirir e adicioná-los ao carrinho de compras. Eles podem escolher entre uma variedade de produtos disponíveis no menu, ajustar quantidades e visualizar o total acumulado antes de prosseguir para o pagamento. 
+> * Realizar Pedido: Esse caso de uso inicia quando o cliente já adicionou os itens no carrinho e clica em Comprar. O sistema solicita que o cliente confira o pedido. O cliente clica em Finalizar Pedido. O Sistema solicita o pagamento. Cliente realiza pagamento. O Sistema verifica o pagamento. O Sistema salva o pedido e envia o pedido para preparo. O sistema imprimi o recibo com o valor e o número do pedido. O caso de uso se encerra.
 
-> * Realizar pagamento: Esse caso de uso inicia quando o cliente clica em Pagar. O cliente escolhe o método de pagamento. O sistema habilita a opção de pagamento. O cliente realiza o pagamento. O sistema processa pagamento. O sistema imprimi o recibo com o valor e o número do pedido. O caso de uso se encerra. 
+> * Realizar pagamento: Esse caso de uso inicia quando o cliente clica em Pagar. O sistema lista as opções de pagamento. O cliente escolhe um  método de pagamento. O sistema habilita a opção de pagamento e solicita que o cliente entre com os dados necessários para a opção. O cliente realiza o pagamento. O sistema processa pagamento. O caso de uso se encerra. 
 
-> * Consultar Menu: Esse caso de uso inicia quando o cliente clica em Realizar Pedido. O sistema exibe as categorias e as bebidas disponíveis. O caso de uso se encerra.
+> * Consultar Menu: Esse caso de uso inicia quando o cliente clica em Realizar Pedido. O sistema exibe as categorias e os produtos disponíveis. O caso de uso encerra.
 
 > * Gerenciar Carrinho: Esse caso de uso inicia quando o cliente clica em Adicionar/Remover algum item. O sistema adiciona/remove o item no carrinho. O cliente pode adicionar, remover ou alterar a quantidade de algum item no carrinho. O sistema atualiza o carrinho. O caso de uso encerra. 
 
-> * Escolher Método de Pagamento: Os clientes têm a flexibilidade de escolher entre diferentes métodos de pagamento aceitos pelo sistema, como cartões de crédito, débito ou outros métodos eletrônicos. 
+> * Escolher Método de Pagamento: Esse caso de uso inicia quando o cliente está realizando o pagamento do pedido. O sistema lista as opções de pagemento. O cliente escolhe a opção de pagamento. O caso de uso encerra. 
 
 **Ator Funcionário**
 
-> * Receber Pedido: Funcionários responsáveis pelo preparo e entrega dos pedidos recebem as informações dos itens solicitados pelos clientes. Eles usam essa função para confirmar os itens a serem preparados e monitorar o status da preparação até a conclusão. 
+> * Receber Pedido: Esse caso de uso inicia quando o cliente realiza um pedido. O sistema lista os pedidos em ordem de chegada no painel para os funcionários. O funcionário acessam o pedido com as informações dos itens solicitados pelos clientes. O caso de uso encerra.
 
-> * Finalizar Pedido: Após a preparação dos itens e o pagamento serem concluídos, os funcionários encarregados podem marcar o pedido como finalizado no sistema. Isso sinaliza que o pedido está pronto para entrega ou para ser retirado pelo cliente.
-
+> * Finalizar Pedido: Esse caso de uso inicia quando o funcionário finaliza o preparo do pedido. O funcionário confima a finalização do pedido. O sistema atualiza o status do pedido para finalizado e exibe o pedido no painel. O cliente retira o pedido mostrando o recibo. O sistema atualiza o painel e o pedido para de ser listado. O caso de uso encerra.
 
 ## Modelo de Caso de Uso - Inicial 
 ![image](https://github.com/luisfernandomp/FastDrink/assets/53625024/f3505a0e-cf60-4c5f-9aa8-e9aafd915d39)
