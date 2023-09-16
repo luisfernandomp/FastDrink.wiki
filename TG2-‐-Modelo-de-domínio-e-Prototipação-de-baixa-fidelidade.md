@@ -7,9 +7,25 @@
 > https://www.figma.com/file/oMXFowo3bcDAaWzjKGflIe/DEV-team-library?type=design&mode=design&t=JYJG2TFsw6QkH3eQ-1
 
 ### Tela 1
-> ![Tela 1](https://github.com/luisfernandomp/FastDrink/assets/126597275/5544aae9-1c34-467d-8c14-1e9c2ec09984)
-
+> ![Tela 1](https://github.com/luisfernandomp/FastDrink/assets/53625024/228fe43d-d7fe-4c4e-942a-887afa58094f)
 ***
 
 ### Tela 2
-![Tela 2](https://github.com/luisfernandomp/FastDrink/assets/126597275/4022cd95-8852-4099-808b-82ab2f7018f9)
+> ![Tela 2](https://github.com/luisfernandomp/FastDrink/assets/53625024/aaa0d82a-c809-4a06-a55b-342a6da9e842)
+**
+
+### Tela 3
+> ![Tela 3](https://github.com/luisfernandomp/FastDrink/assets/53625024/88019263-eb52-4574-b259-f853fa755fe1)
+**
+
+### Tela 4
+> ![Tela 4](https://github.com/luisfernandomp/FastDrink/assets/53625024/d9cc84e2-2b21-49eb-9dc5-db3fb4e8e216)
+**
+
+### Tela 5
+> ![Tela 5](https://github.com/luisfernandomp/FastDrink/assets/53625024/6b3cb643-7495-415e-999a-e87b9fd58a00)
+**
+
+### Tela 6
+> ![Tela 6](https://github.com/luisfernandomp/FastDrink/assets/53625024/2cff4470-71bf-4012-b290-4488f2fe0c28)
+**
