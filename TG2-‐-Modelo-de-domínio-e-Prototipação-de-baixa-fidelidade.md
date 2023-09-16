@@ -19,7 +19,7 @@
 **
 
 ### Tela 4
-> ![Tela 4](https://github.com/luisfernandomp/FastDrink/assets/53625024/d9cc84e2-2b21-49eb-9dc5-db3fb4e8e216)
+![Tela 4](https://github.com/luisfernandomp/FastDrink/assets/53625024/bebd2118-66cd-4b7c-9880-97d3830e471d)
 **
 
 ### Tela 5
