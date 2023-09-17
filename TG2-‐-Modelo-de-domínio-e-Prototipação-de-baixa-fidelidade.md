@@ -1,13 +1,13 @@
 ## Modelo de domínio
 ### Como a modelagem foi realizada?
 1. Padão de análise "Carrinho de Compras":
-> Durante a modelagem percebeu-se que esse padrão de análise encaixaria perfeitamente no caso de uso descrito no sistema "Gerenciar carrinho", por isso, ele foi introduzido com pequenas alterações como a introdução da classe Categoria e a remoção das clases Profile e Membro que no contexto não teriam utilidade.
+> Durante o processo de modelagem, tornou-se evidente que o padrão de análise "Carrinho de Compras" se encaixaria de maneira ideal no caso de uso denominado "Gerenciar Carrinho" do sistema. Assim, ele foi incorporado com algumas adaptações específicas, como a introdução da classe "Categoria" e a exclusão das classes "Profile" e "Membro", que se mostraram desnecessárias no contexto da situação.
 2. Caso de uso "Realizar pagamento"
-> Para contemplar esse caso de uso foi introduzida a classe Pagamento com uma associação com a classe Fatura, o ator desse caso de uso é o Cliente, e nessa situação um cliente pode ter somente um pagamento associado. Esse caso de uso inclui "Escolher método de pagamento", por isso, foi associado à classe Pagamento abstrata, e tendo 3 tipos CartaoCredito, CartaoDebito e PIX.
+> Para abranger o cenário do caso de uso "Realizar Pagamento", foi introduzida a classe "Pagamento" com uma associação direta à classe "Fatura". Neste caso, o ator principal é o "Cliente", e foi estabelecido que cada cliente pode estar associado a um ou mais pagamentos. Além disso, este caso de uso inclui a etapa "Escolher Método de Pagamento", o que levou à associação com a classe abstrata "Pagamento", que, por sua vez, possui três tipos distintos: "Cartão de Crédito", "Cartão de Débito" e "PIX".
 3. Caso de uso "Consultar Menu":
-> Para contemplar esse caso de uso foi introduzida a classe Categoria aos produtos, para que eles possam ser agrupados por categorias na listagem de produtos para o cliente.
+> No contexto do caso de uso "Consultar Menu", a fim de permitir que os clientes visualizem e naveguem facilmente pelos produtos disponíveis, foi introduzida a classe "Categoria" na estrutura dos produtos. Isso possibilita a organização dos produtos em grupos, facilitando a apresentação e busca por parte dos clientes.
 4. Para contemplar o caso de uso "Finalizar Pedido":
-> Esse caso de uso é realizado pelo ator Funcionário, por isso, foi introduzida uma classe Funcionario com uma associação com a classe Pedidos, um Funcionario podem visualizar um ou mais Pedidos, e um Pedido pode ser visualizado por um ou vários Funcionários, que posteriormente poderam alterar o status desse pedido o enviando para Finalizado.
+> O caso de uso "Finalizar Pedido" é executado pelo ator "Funcionário". Para suportar essa funcionalidade, foi criada a classe "Funcionário" com uma associação direta com a classe "Pedidos". Cada funcionário pode visualizar um ou mais pedidos, e, inversamente, um pedido pode ser visualizado por um ou vários funcionários. Isso permite que os funcionários monitorem e atualizem o status dos pedidos, encaminhando-os para o estado "Finalizado" quando apropriado.
 
 ![image](https://github.com/luisfernandomp/FastDrink/assets/53625024/28f0f68d-2721-4511-b2a1-1472d8c75b8a)
 ***
