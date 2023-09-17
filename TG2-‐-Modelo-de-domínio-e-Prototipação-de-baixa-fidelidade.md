@@ -1,4 +1,14 @@
 ## Modelo de domínio
+* Como a modelagem foi realizada?
+1. Padão de análise "Carrinho de Compras":
+> Durante a modelagem percebeu-se que esse padrão de análise encaixaria perfeitamente no caso de uso descrito no sistema "Gerenciar carrinho", por isso, ele foi introduzido com pequenas alterações como a introdução da classe Categoria e a remoção das clases Profile e Membro que no contexto não teriam utilidade.
+2. Caso de uso "Realizar pagamento"
+> Para contemplar esse caso de uso foi introduzida a classe Pagamento com uma associação com a classe Fatura, porém nessa situação um cliente ter somente um pagamento associado: Esse caso de uso inicia quando o cliente clica em Pagar.
+3. Caso de uso "Consultar Menu":
+> Para contemplar esse caso de uso foi introduzida a classe Categoria aos produtos, para que eles possam ser agrupados por categorias na listagem de produtos para o cliente.
+4. Para contemplar o caso de uso "Finalizar Pedido":
+> Esse caso de uso é realizado pelo ator Funcionário, por isso, foi introduzida uma classe Funcionario com uma associação com a classe Pedidos, um Funcionario podem visualizar um ou mais Pedidos, e um Pedido pode ser visualizado por um ou vários Funcionários, que posteriormente poderam alterar o status desse pedido o enviando para Finalizado.
+
 ![image](https://github.com/luisfernandomp/FastDrink/assets/53625024/52650a43-f679-4bd7-b29b-828626d2965f)
 
 ***
