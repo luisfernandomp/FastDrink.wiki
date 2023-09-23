@@ -1,4 +1,4 @@
-# Requisitos Funcionais
+## Requisitos Funcionais
 
 **Identificação do Usuário**
 > * O sistema deve permitir que os usuários se identifiquem usando seu  CPF e nome.
@@ -45,25 +45,26 @@
 > * O sistema deve exibir o pedido finalizado no painel, indicando que está pronto para ser retirado pelo cliente. 
 > * O cliente deve mostrar o recibo ao retirar o pedido. Após a retirada do pedido pelo cliente, o sistema deve atualizar o painel e remover o pedido da lista de pedidos pendentes. 
 
-# Requisitos não Funcionais
-
-### Introdução
+## Requisitos não Funcionais
 Este documento é o repositório de todos os requisitos do Totem “FASTDRINKS” não documentados nos casos de uso.
 
 **Segurança e Privacidade**
 > * O sistema deve implementar medidas de segurança robustas para proteger os dados dos clientes, incluindo informações de pagamento e pessoais. 
 > * O sistema deve estar em conformidade com regulamentações de privacidade, como o GDPR (Regulamento Geral de Proteção de Dados) ou leis locais aplicáveis. Esses requisitos são uma extensão dos já mencionados e abrangem aspectos adicionais para garantir a funcionalidade, segurança e conformidade do sistema de pedidos. Certifique-se de que todos esses requisitos sejam considerados durante o desenvolvimento do sistema.
 > * O sistema deve estar atualizado com os últimos patchs de segurança.
+> * O sistema deve ser resistente a ataques de hackers e malware.
 
 **Usabilidade**
 **Fatores Humanos**
-> * O cliente será capaz de ver o que está escrito em um grande monitor de vídeo no totem. Dessa forma:
-> * O texto deve ser facilmente visível a uma distância de um metro. Cores associadas com formas comuns de daltonismo devem ser evitadas.
-Velocidade, facilidade e processamento isento de erros são de importância primordial no processamento de vendas, pois o comprador deseja ir embora rapidamente, senão ele perceberá, de forma menos positiva a experiência de compra (bem como quem está vendendo).
-
-**Confiabilidade**
-> *Facilidade de recuperação
-> *Se ocorrer uma falha no uso de um serviço externo (autorização de pagamentos, sistema de contabilidade, etc.) tente resolver o problema com uma solução local (por exemplo, armazenar e seguir em frente), de modo a poder completar uma venda. Aqui, é necessário muito mais análise.
+> * A tela de listagem de opções de pagamento deve ser fácil de entender e usar.
+> * O cliente deve ser capaz de escolher a opção de pagamento desejada rapidamente.
+> * O cliente será capaz de ver o que está escrito em um grande monitor de vídeo no totem. Dessa forma: O texto deve ser facilmente visível a uma distância de um metro. Cores associadas com formas comuns de daltonismo devem ser evitadas.
+> * Velocidade, facilidade e processamento isento de erros são de importância primordial no processamento de vendas, pois o comprador deseja ir embora rapidamente, senão ele perceberá, de forma menos positiva a experiência de compra (bem como quem está vendendo).
 
 **Desempenho**
-> * Conforme mencionado em fatores humanos, os compradores querem completar o processamento de uma venda muito rapidamente. Um gargalo em potencial é a autorização externa de pagamento. Nosso objetivo é obter uma autorização em menos de um minuto, em 90% das vezes.
+> * Os clientes querem poder realizar um pedido muito rapidamente. Um gargalo em potencial é a autorização externa de pagamento. Nosso objetivo é obter uma autorização em menos de um minuto, em 90% das vezes.
+> * O sistema deve ser capaz de lidar com um grande número de pedidos simultâneos.
+
+## Regras de negócio
+> * 1. Regra de aplicação de promoções
+> * Aplica-se 
