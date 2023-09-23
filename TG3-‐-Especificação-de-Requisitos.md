@@ -10,7 +10,6 @@
 
 **Administração de Pedidos**
 > * O sistema deve permitir que os funcionários cancelem pedidos, se necessário, e notifiquem os clientes afetados. 
-> * O sistema deve permitir que os funcionário atualizem o status dos pedidos, informando os clientes sobre o progresso da preparação e entrega. 
 
 **Relatórios e Análises**
 > * O sistema deve gerar relatórios periódicos sobre o desempenho do negócio, incluindo vendas, tendências de produtos e satisfação do cliente. 
@@ -31,12 +30,17 @@
 > * O sistema deve permitir que o cliente altere a quantidade de itens no carrinho. 
 > * O sistema deve atualizar o carrinho de acordo com as ações do cliente. 
 
+**Escolher Método de Pagamento**
+> * O sistema deve exibir uma lista de opções de pagamento disponíveis.
+> * Cada opção de pagamento deve ser identificada por um nome e um ícone.
+> * O cliente deve poder selecionar uma opção de pagamento da lista.
+
 **Receber Pedido**
-> * O sistema deve listar os pedidos recebidos em ordem de chegada em um painel. 
+> * O sistema deve listar os pedidos recebidos em ordem de chegada em um painel que poderá ser acessado pelos funcionários. 
 > * Os funcionários devem ter acesso aos detalhes do pedido, incluindo informações sobre os itens solicitados pelos clientes. 
 > * Os funcionários devem ser capazes de marcar o pedido como "em preparo" ou "recebido" após revisarem as informações.
 
-**Finalizar Pedido **
+**Finalizar Pedido**
 > * Os funcionários devem confirmar a finalização do pedido no sistema. Após a confirmação, o sistema deve atualizar o status do pedido para "finalizado". 
 > * O sistema deve exibir o pedido finalizado no painel, indicando que está pronto para ser retirado pelo cliente. 
 > * O cliente deve mostrar o recibo ao retirar o pedido. Após a retirada do pedido pelo cliente, o sistema deve atualizar o painel e remover o pedido da lista de pedidos pendentes. 
