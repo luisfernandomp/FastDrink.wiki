@@ -1,6 +1,5 @@
 # Requisitos Funcionais
 
-***
 
 **Identificação do Usuário**
 > * O sistema deve permitir que os usuários se identifiquem usando seu  CPF e nome.
