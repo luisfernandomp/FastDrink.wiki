@@ -1,6 +1,5 @@
 # Requisitos Funcionais
 
-
 **Identificação do Usuário**
 > * O sistema deve permitir que os usuários se identifiquem usando seu  CPF e nome.
 > * O sistema deve garantir que apenas usuários identificados possam realizar pedidos e acessar determinadas funcionalidades. 
@@ -43,8 +42,6 @@
 > * O cliente deve mostrar o recibo ao retirar o pedido. Após a retirada do pedido pelo cliente, o sistema deve atualizar o painel e remover o pedido da lista de pedidos pendentes. 
 
 # Requisitos não Funcionais
-
-***
 
 ### Introdução
 Este documento é o repositório de todos os requisitos do Totem “FASTDRINKS” não documentados nos casos de uso.
