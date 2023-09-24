@@ -11,6 +11,11 @@
 **Administração de Pedidos**
 > * O sistema deve permitir que os funcionários cancelem pedidos, se necessário, e notifiquem os clientes afetados. 
 
+**Cupom de desconto**
+> * O sistema deve permitir que usuários administradores criam cupons de desconto para os produtos.
+> * O sistema deve permitir incluir uma data de validade para os cupons.
+> * O sistema deve permitir cancelar ou excluir um cupom. 
+
 **Relatórios e Análises**
 > * O sistema deve gerar relatórios periódicos sobre o desempenho do negócio, incluindo vendas, tendências de produtos e satisfação do cliente. 
 
@@ -66,5 +71,26 @@ Este documento é o repositório de todos os requisitos do Totem “FASTDRINKS�
 > * O sistema deve ser capaz de lidar com um grande número de pedidos simultâneos.
 
 ## Regras de negócio
-> * 1. Regra de aplicação de promoções
-> * Aplica-se 
+> * Regra de cupom de desconto
+ > * O cupom de desconto pode ser aplicado a somente um pedido, sendo limitado a apenas um cupom por pedido.
+ > * Os cupons de desconto não podem ter porcentagem de desconto acima de 15%.
+ > * O desconto sobre o pedido será aplicado antes do cálculo de impostos sendo exibido para o cliente.
+ > * **Mutabilidade - ** baixa
+
+> * Regra de desconto para a compra de 3 itens do mesmo produto
+ > * A partir da adição do terceiro item do mesmo produto no carrinho o pedido receberá um desconto de 10% sobre o valor do terceiro item adicionado.
+ > * **Mutabilidade - ** alta, cada estabelecimento poderá definir o uso ou não da regra de desconto.
+
+> * Regra sobre gorjeta
+ > * Será adicionado uma taxa de R$0,55 centavos em cada pedido sobre a gorjeta imposta para os bartenders.
+ > * Para pedidos que tiverem um valor superior a R%80,00 será isentos da taxa.
+ > * **Mutabilidade - ** baixa, porém cada estabelecimento poderá definir o valor da gorjeta a ser cobrada.
+
+> * Regra sobre o preparo de pedidos
+ > * Um funcionário só poderar preparar pedidos na ordem da fila do sistema, assim um pedido não pode ser finalizado antes de outro que esteja à sua frente.
+ > * **Mutabilidade - ** baixa.
+
+> * Regra sobre cancelamento de pedidos
+ > * Um pedido poderá ser cancelado após sua finalização somente por funcionários autorizados
+ > * O cliente será reembolsado no valor integral da sua compra mediante estorno.
+ > * **Mutabilidade - ** baixa.
