@@ -88,10 +88,11 @@ _Mutabilidade - baixa, porém cada estabelecimento poderá definir o valor da go
 
 **Regra sobre o preparo de pedidos**
  > * Um funcionário só poderar preparar pedidos na ordem da fila do sistema, assim um pedido não pode ser finalizado antes de outro que esteja à sua frente.
+ > * Somente um funcionário pode preparar um pedido.
+ > * O pedido só pode ser entregue se os items estiverem prontos.
 _Mutabilidade - baixa._
 
 **Regra sobre cancelamento de pedidos**
- > * Um pedido poderá ser cancelado após sua finalização somente por funcionários autorizados
+ > * Um pedido poderá ser cancelado após sua finalização somente por funcionários autorizados.
  > * O cliente será reembolsado no valor integral da sua compra mediante estorno.
 _Mutabilidade - baixa._
-
