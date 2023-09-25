@@ -96,3 +96,7 @@ _Mutabilidade - baixa._
  > * Um pedido poderá ser cancelado após sua finalização somente por funcionários autorizados.
  > * O cliente será reembolsado no valor integral da sua compra mediante estorno.
 _Mutabilidade - baixa._
+
+**Regra sobre manuseio de sistema**
+ > * Manter um controle rigoroso do estoque de bebidas para garantir que as quantidades disponíveis estejam sempre precisas.
+ > * Ter um plano de comunicação de emergência em caso de problemas técnicos ou situações de segurança.
