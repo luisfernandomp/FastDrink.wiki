@@ -94,3 +94,4 @@ _Mutabilidade - baixa._
  > * Um pedido poderá ser cancelado após sua finalização somente por funcionários autorizados
  > * O cliente será reembolsado no valor integral da sua compra mediante estorno.
 _Mutabilidade - baixa._
+
