@@ -14,3 +14,6 @@
 > * Como carrinho possuí os dados iniciais de Pedido delegou-se a ele a responsabilidade de criar Pedido
 
 
+![TG4 - Diagrama de Sequência Projeto - FastDrinks](https://github.com/luisfernandomp/FastDrink/assets/76019084/036fe518-c481-4ce9-a26f-9619ac546387)
+
+
