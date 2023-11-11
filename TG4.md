@@ -15,10 +15,24 @@
 
 **2. Criador**
 * O padrão criador foi usado para atingir os seguintes objetivos: 
-> * Como carrinho é composto por Itens delegou-se a ele a responsabilidade de criar os Item
-> * Como carrinho possuí os dados iniciais de Pedido delegou-se a ele a responsabilidade de criar Pedido
+> * Como Carrinho é composto por Itens delegou-se a ele a responsabilidade de criar os Item
+> * Como Carrinho possuí os dados iniciais de Pedido delegou-se a ele a responsabilidade de criar Pedido
+> * Como Pedido tem uma associação de Pagamento, ele ficou responsável por criar Pagamento
+> * Como Pagamento possuí os dados inicias de Fatura, ele ficou responsável por criar Fatura
 
+**3. Especialista na Informação**
+* O padrão especialista foi usado para atingir os seguintes objetivos: 
+> * Objetos com que possuem a informação devem ser os reponsáveis por manipulá-la
+> * Como Pedido possuí as informações necessárias para calcular o total, ele fica com essa responsabilidade
+> * Como Item possuí as informações necessárias para calcular o sub-total, ele fica com essa responsabilidade
 
-![TG4 - Diagrama de Sequência Projeto - FastDrinks](https://github.com/luisfernandomp/FastDrink/assets/76019084/036fe518-c481-4ce9-a26f-9619ac546387)
+**4. Baixo Acoplamento**
+* O padrão baixo acoplamento foi usado para atingir os seguintes objetivos: 
+> * Objetos com baixa dependência
+> * Objeto Controller não fica responsável pelas instâncias, isso delegado para outros objetos, como o caso de Carrinho que criou pedido para apoiar o baixo acoplamento
+>  * Como Pagamento que criou Fatura apoiando o baixo acoplamento, tirando essa responsabilidade de Pedido
 
+**5. Indireção**
+* O padrão indereção foi usado para atingir os seguintes objetivos: 
+> * Atuar como intermediário entre Pagamento e sistemas de pagamento (API), ocultando as variações, por exemplo, quando se tem mais de um método de pagamento (PIX, cartão de débito, cartão de crédito) protegendo o projeto contra as variações nas interfaces externas
 
