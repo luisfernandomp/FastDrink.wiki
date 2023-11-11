@@ -1,3 +1,8 @@
+# Diagrama de Sequência de Projeto
+![FastDrink](https://github.com/luisfernandomp/FastDrink/assets/53625024/14e6463d-983b-47c5-aa85-e54a2e3418bb)
+
+
+
 # Padrões de Software aplicados
 
 ***
