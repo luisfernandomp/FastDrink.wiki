@@ -1,7 +1,7 @@
 # Diagrama de Componentes
 ![FastDrink-comp](https://github.com/luisfernandomp/FastDrink/assets/53625024/f1f3fad8-0a90-492a-9ca0-f2f0b88de55c)
 
-* O componente InterfaceToten se conecta com o componente CarrinhoCompra para fornecer os dados de entrada.
+* O componente InterfaceToten se conecta com o componente CarrinhoCompra para fornecer os dados de entrada do carrinho, como itens, quantidade, dados do cliente, dados de pagamento.
 
 * O componente CarrinhoCompra se conecta com o componente GerenciamentoPedido para fornecedor os dados do pedido, depois que o mesmo foi finalizado pelo cliente.
 
